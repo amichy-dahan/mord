@@ -1,0 +1,301 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Heebo', sans-serif;
+    direction: rtl;
+    background: #f8f9fb;
+    color: #222;
+    line-height: 1.7;
+}
+
+/* Navbar */
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 999;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+}
+
+nav .logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0d2b45;
+}
+
+nav a {
+    text-decoration: none;
+    background: #c9a227;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    
+    transition: 0.3s;
+}
+
+nav a:hover {
+    transform: scale(1.05);
+}
+
+/* Hero */
+header {
+
+    
+    height: 130vh;
+    background:
+        linear-gradient(rgba(13,43,69,0.6), rgba(13,43,69,0.6)),
+        url('mord.png') center/cover;
+        background-repeat: no-repeat;
+      
+        background-position: center 20%; 
+        background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero {
+    max-width: 800px;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 35px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.buttons a {
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.buttons a:first-child {
+    background: #c9a227;
+    color: white;
+}
+
+.buttons a:last-child {
+    background: white;
+    color: #0d2b45;
+}
+
+.buttons a:hover {
+    transform: translateY(-3px);
+}
+
+/* Sections */
+section {
+    padding: 90px 8%;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #0d2b45;
+}
+
+/* About */
+.about {
+    text-align: center;
+    max-width:70%;
+    margin: auto;
+    
+}
+
+.about p {
+    font-size: 24px;
+    color: #555;
+  
+    font-weight: 500;
+    margin-left: 30px;
+}
+
+.about-content{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  
+}
+
+/* AI section */
+.ai-help {
+    background: white;
+    text-align: center;
+    border-radius: 20px;
+    margin: 40px auto;
+    max-width: 900px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.ai-help button {
+    margin-top: 20px;
+    padding: 14px 30px;
+    border: none;
+    background: #0d2b45;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+/* Process */
+.process {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+.step {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.04);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.step:hover {
+    transform: translateY(-8px);
+}
+
+/* Reviews */
+.reviews {
+    background: #ffffff;
+}
+
+.review {
+    background: #f4f6f8;
+    padding: 25px;
+    border-radius: 16px;
+    margin: 15px auto;
+    max-width: 700px;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* FAQ */
+.faq details {
+    background: white;
+    margin-bottom: 15px;
+    padding: 20px;
+    border-radius: 14px;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+.faq summary {
+    font-weight: bold;
+    color: #0d2b45;
+}
+
+/* Contact */
+#contact {
+    background: #0d2b45;
+    color: white;
+    border-radius: 30px 30px 0 0;
+}
+
+form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+form input {
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+form button {
+    padding: 16px;
+    border: none;
+    background: #c9a227;
+    color: white;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    transform: scale(1.03);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    nav {
+        padding: 15px 5%;
+    }
+
+    nav .logo {
+        font-size: 18px;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+    header {
+        background-position:  70% center; 
+    
+}
+
+.about-content{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+.about p {
+  width: 100%;
+    margin-bottom: 30px;
+    margin-left: 0px;
+}
+.about {
+    text-align: center;
+    max-width:90%;
+    margin: auto;
+    
+}
+}
